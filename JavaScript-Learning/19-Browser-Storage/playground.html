@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>19-Browser-Storage playground</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, sans-serif; max-width: 720px; margin: auto; padding: 16px; }
+  #sandbox, #output { border: 1px solid #8887; padding: 16px; min-height: 60px; }
+  #output { white-space: pre-wrap; }
+  .highlight { outline: 3px solid orange; }
+</style></head>
+<body>
+  <h1>Lesson playground</h1>
+  <label>Lesson <select id="lesson"><option value="">Choose a lesson</option><option>01-localStorage.js</option><option>02-sessionStorage.js</option><option>03-setItem.js</option><option>04-getItem.js</option><option>05-removeItem.js</option><option>06-clear.js</option><option>07-json-stringify.js</option><option>08-json-parse.js</option><option>09-cookies-basics.js</option></select></label>
+  <h2>Page area</h2><div id="sandbox"></div>
+  <h2>Console output</h2><pre id="output"></pre>
+  <script src="playground.js"></script>
+</body></html>
